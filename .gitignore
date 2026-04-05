@@ -1,0 +1,8 @@
+auto-proxy
+auto-proxy.exe
+auto-proxy-mac
+auto-proxy-linux
+.DS_Store
+*.log
+config.json
+.env

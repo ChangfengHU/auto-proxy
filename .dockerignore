@@ -1,0 +1,40 @@
+# Git
+.git
+.gitignore
+
+# Build artifacts
+auto-proxy
+auto-proxy-mac
+*.exe
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Documentation
+*.md
+!README.md
+
+# Scripts
+deploy.sh
+test*.sh
+manual-*.sh
+finish-*.sh
+setup-*.sh
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# Temp files
+tmp/
+temp/
